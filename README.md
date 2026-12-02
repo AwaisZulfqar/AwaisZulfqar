@@ -5,7 +5,7 @@ Full-Stack Developer • React • Next.js • Node.js • AI Integration
 </h3>
 
 <p align="center">
-Full-stack developer with 2+ years of experience building scalable web applications using React, Next.js, Node.js, Fastify, PostgreSQL, and MongoDB.
+Full-stack developer with 3+ years of experience building scalable web applications using React, Next.js, Node.js, Fastify, PostgreSQL, and MongoDB.
 Currently building SaaS products at <strong>Enigmatix (Pvt) Ltd</strong> and exploring AI model integration with OpenAI and PyTorch.
 </p>
 
